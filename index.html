@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agentics.Ventures — Startup Studio for Agentic AI</title>
+  <meta name="description" content="Agentics.Ventures is a startup studio building the autonomous AI future. Home to Agentics Foundation and a growing portfolio of ventures in agentic AI, neurotechnology, quantum computing, and ethical systems." />
+  <meta property="og:title" content="Agentics.Ventures — Startup Studio for Agentic AI" />
+  <meta property="og:description" content="Building the autonomous AI future through responsible innovation, open collaboration, and human-centered design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://agentics.ventures" />
+
+  <!-- Fonts: Clash Display (bold tech authority) + Satoshi (clean body) -->
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════ HEADER ═══════════════════════════════════ -->
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a href="#top" class="logo-link" aria-label="Agentics.Ventures home">
+        <svg class="logo-svg" viewBox="0 0 160 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Agentics.Ventures logo" role="img">
+          <!-- A hexagonal node mark -->
+          <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" stroke="currentColor" stroke-width="2" fill="none"/>
+          <circle cx="16" cy="16" r="3.5" fill="currentColor"/>
+          <line x1="28" y1="16" x2="36" y2="16" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+          <!-- Wordmark -->
+          <text x="42" y="22" font-family="'Clash Display', sans-serif" font-size="15" font-weight="600" fill="currentColor" letter-spacing="0.5">AGENTICS</text>
+          <text x="131" y="22" font-family="'Clash Display', sans-serif" font-size="15" font-weight="400" fill="currentColor" opacity="0.55">.V</text>
+        </svg>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#foundation">Foundation</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#ethics">Ethics</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#blog">Insights</a></li>
+          <li><a href="#contact" class="nav-cta">Get Involved</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Switch to light mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <ul role="list">
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#foundation">Foundation</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#ethics">Ethics</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#blog">Insights</a></li>
+        <li><a href="#contact">Get Involved</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+        <div class="hero-orb hero-orb--3"></div>
+        <!-- Animated node network -->
+        <svg class="hero-nodes" viewBox="0 0 1440 600" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <circle cx="200" cy="150" r="3" fill="var(--color-accent)" opacity="0.6" class="node"/>
+          <circle cx="450" cy="80" r="2" fill="var(--color-accent)" opacity="0.4" class="node"/>
+          <circle cx="700" cy="200" r="4" fill="var(--color-accent)" opacity="0.7" class="node"/>
+          <circle cx="950" cy="120" r="2.5" fill="var(--color-accent-alt)" opacity="0.5" class="node"/>
+          <circle cx="1150" cy="180" r="3" fill="var(--color-accent)" opacity="0.5" class="node"/>
+          <circle cx="350" cy="300" r="2" fill="var(--color-accent-alt)" opacity="0.4" class="node"/>
+          <circle cx="600" cy="380" r="3.5" fill="var(--color-accent)" opacity="0.6" class="node"/>
+          <circle cx="850" cy="320" r="2" fill="var(--color-accent)" opacity="0.4" class="node"/>
+          <circle cx="1100" cy="400" r="3" fill="var(--color-accent-alt)" opacity="0.5" class="node"/>
+          <line x1="200" y1="150" x2="450" y2="80" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.2"/>
+          <line x1="450" y1="80" x2="700" y2="200" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.2"/>
+          <line x1="700" y1="200" x2="950" y2="120" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.2"/>
+          <line x1="950" y1="120" x2="1150" y2="180" stroke="var(--color-accent-alt)" stroke-width="0.5" opacity="0.2"/>
+          <line x1="200" y1="150" x2="350" y2="300" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.15"/>
+          <line x1="350" y1="300" x2="600" y2="380" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.2"/>
+          <line x1="600" y1="380" x2="850" y2="320" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.15"/>
+          <line x1="850" y1="320" x2="1100" y2="400" stroke="var(--color-accent-alt)" stroke-width="0.5" opacity="0.2"/>
+          <line x1="700" y1="200" x2="600" y2="380" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.1"/>
+          <line x1="950" y1="120" x2="850" y2="320" stroke="var(--color-accent)" stroke-width="0.5" opacity="0.1"/>
+          <line x1="1150" y1="180" x2="1100" y2="400" stroke="var(--color-accent-alt)" stroke-width="0.5" opacity="0.15"/>
+        </svg>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Startup Studio · Agentic AI
+        </div>
+
+        <h1 class="hero-heading reveal reveal--delay-1">
+          Building the<br/>
+          <span class="text-gradient">Autonomous</span><br/>
+          AI Future
+        </h1>
+
+        <p class="hero-sub reveal reveal--delay-2">
+          Agentics.Ventures is a startup studio at the frontier of agentic AI — incubating ventures in autonomous systems, neurotechnology, quantum computing, ethical infrastructure, and decentralized intelligence. Founded on the principle that AI should serve humanity, not supplant it.
+        </p>
+
+        <div class="hero-actions reveal reveal--delay-3">
+          <a href="#portfolio" class="btn btn--primary">Explore Portfolio</a>
+          <a href="#foundation" class="btn btn--ghost">Our Foundation</a>
+        </div>
+
+        <div class="hero-stats reveal reveal--delay-4">
+          <div class="stat">
+            <span class="stat-number">200<span class="stat-plus">+</span></span>
+            <span class="stat-label">Active Ventures</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">12</span>
+            <span class="stat-label">Research Domains</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">∞</span>
+            <span class="stat-label">Frontier Thinking</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ MISSION ═══════════════════════════════════ -->
+    <section class="section mission-section" id="mission" aria-labelledby="mission-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal">Our Mission</span>
+          <h2 class="section-title reveal" id="mission-title">Intelligence with Purpose</h2>
+        </div>
+
+        <div class="mission-grid">
+          <div class="mission-statement reveal">
+            <p class="mission-lead">
+              We exist at the intersection of what AI can do and what AI <em>should</em> do. Every venture in our studio is built with a dual mandate: push the frontier of what's technically possible, and ensure that progress serves human flourishing.
+            </p>
+            <p>
+              From autonomous multi-agent architectures to brain-computer interfaces, from programmable research to sovereign AI governance — we build systems that augment human capability rather than replace human agency.
+            </p>
+            <a href="#foundation" class="text-link">Learn about the Foundation →</a>
+          </div>
+
+          <div class="mission-pillars">
+            <div class="pillar reveal reveal--delay-1">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M24 4l8 14H16L24 4z"/>
+                  <circle cx="24" cy="32" r="10"/>
+                  <line x1="24" y1="18" x2="24" y2="22"/>
+                </svg>
+              </div>
+              <h3>Autonomous Intelligence</h3>
+              <p>Building multi-agent systems that reason, coordinate, and execute — with full human oversight at the governance layer.</p>
+            </div>
+
+            <div class="pillar reveal reveal--delay-2">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="6" y="10" width="36" height="28" rx="4"/>
+                  <path d="M18 24h12M24 18v12"/>
+                  <circle cx="24" cy="24" r="3" fill="currentColor"/>
+                </svg>
+              </div>
+              <h3>Human-Centered Design</h3>
+              <p>Every product we incubate begins with a human need and returns to it continuously throughout development.</p>
+            </div>
+
+            <div class="pillar reveal reveal--delay-3">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polygon points="24,6 44,18 44,30 24,42 4,30 4,18"/>
+                  <polygon points="24,14 36,21 36,27 24,34 12,27 12,21" opacity="0.4"/>
+                  <circle cx="24" cy="24" r="3" fill="currentColor"/>
+                </svg>
+              </div>
+              <h3>Open Ecosystem</h3>
+              <p>We champion interoperable, open standards — from A2A protocols to blockchain execution layers — so intelligence scales for everyone.</p>
+            </div>
+
+            <div class="pillar reveal reveal--delay-4">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M24 6C14 6 8 14 8 22c0 12 16 20 16 20s16-8 16-20c0-8-6-16-16-16z"/>
+                  <path d="M24 16v8l4 4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>Ethical First</h3>
+              <p>Accountability, transparency, and alignment are not afterthoughts — they are the foundation upon which every venture is built.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ FOUNDATION ═══════════════════════════════════ -->
+    <section class="section foundation-section" id="foundation" aria-labelledby="foundation-title">
+      <div class="foundation-bg" aria-hidden="true">
+        <div class="foundation-orb"></div>
+      </div>
+      <div class="container">
+        <div class="foundation-grid">
+          <div class="foundation-content">
+            <span class="section-label reveal">The Backbone</span>
+            <h2 class="section-title reveal" id="foundation-title">Agentics Foundation</h2>
+            <p class="reveal">
+              The Agentics Foundation is the nonprofit arm of our studio — a research and governance body that establishes open standards, publishes ethical frameworks, and funds public-good AI initiatives. It is the institutional spine that holds our entire venture portfolio accountable.
+            </p>
+            <p class="reveal">
+              The Foundation convenes researchers, ethicists, engineers, and policymakers around a shared conviction: that agentic AI development must be transparent, participatory, and globally equitable.
+            </p>
+
+            <div class="foundation-pillars reveal">
+              <div class="foundation-item">
+                <div class="fi-icon">
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <rect x="4" y="8" width="24" height="16" rx="2"/>
+                    <path d="M12 12h8M12 16h5"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Open Standards</strong>
+                  <p>Publishing agent communication protocols, safety benchmarks, and interoperability specs as open-source resources.</p>
+                </div>
+              </div>
+              <div class="foundation-item">
+                <div class="fi-icon">
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <circle cx="16" cy="16" r="10"/>
+                    <path d="M16 8v8l4 4"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Research Grants</strong>
+                  <p>Funding independent research into alignment, safety, fairness, and equitable access across the AI stack.</p>
+                </div>
+              </div>
+              <div class="foundation-item">
+                <div class="fi-icon">
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <path d="M8 20l4-4 4 4 8-8"/>
+                    <rect x="4" y="4" width="24" height="24" rx="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Policy Advocacy</strong>
+                  <p>Engaging regulators and legislators with evidence-based frameworks for responsible AI governance.</p>
+                </div>
+              </div>
+              <div class="foundation-item">
+                <div class="fi-icon">
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <circle cx="12" cy="10" r="5"/>
+                    <circle cx="22" cy="10" r="5"/>
+                    <path d="M4 26c0-6 16-6 16 0M18 26c0-4 10-4 10 0"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Community Convening</strong>
+                  <p>Hosting forums, workshops, and working groups that bring diverse voices to the frontier of agentic AI.</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="#contact" class="btn btn--primary reveal">Partner with the Foundation</a>
+          </div>
+
+          <div class="foundation-visual reveal">
+            <div class="foundation-card-stack">
+              <div class="fcard fcard--back" aria-hidden="true">
+                <div class="fcard-dots"></div>
+              </div>
+              <div class="fcard fcard--mid" aria-hidden="true"></div>
+              <div class="fcard fcard--front">
+                <div class="fcard-logo">
+                  <svg viewBox="0 0 80 80" fill="none" width="56" height="56">
+                    <polygon points="40,6 70,23 70,57 40,74 10,57 10,23" stroke="var(--color-accent)" stroke-width="2"/>
+                    <polygon points="40,18 58,28 58,52 40,62 22,52 22,28" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.5"/>
+                    <circle cx="40" cy="40" r="6" fill="var(--color-accent)" opacity="0.8"/>
+                    <line x1="40" y1="28" x2="40" y2="34" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.6"/>
+                    <line x1="40" y1="46" x2="40" y2="52" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.6"/>
+                    <line x1="22" y1="40" x2="34" y2="40" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.6"/>
+                    <line x1="46" y1="40" x2="58" y2="40" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.6"/>
+                  </svg>
+                </div>
+                <h3>Agentics Foundation</h3>
+                <p>Open research. Ethical standards. Public accountability.</p>
+                <div class="fcard-stats">
+                  <div class="fcard-stat"><span>12</span><small>Research Domains</small></div>
+                  <div class="fcard-stat"><span>Open</span><small>Source First</small></div>
+                  <div class="fcard-stat"><span>Global</span><small>Community</small></div>
+                </div>
+                <div class="fcard-tag">501(c)(3) pending · Est. 2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ PORTFOLIO ═══════════════════════════════════ -->
+    <section class="section portfolio-section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal">The Studio</span>
+          <h2 class="section-title reveal" id="portfolio-title">Venture Portfolio</h2>
+          <p class="section-sub reveal">Forty+ ventures across agentic AI, neurotechnology, quantum systems, decentralized infrastructure, and ethical AI — each a frontier experiment with real-world ambition.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="portfolio-filters reveal" role="tablist" aria-label="Filter ventures by category">
+          <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="agentic">Agentic AI</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="neuro">Neurotechnology</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="quantum">Quantum</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="ethics">Ethics &amp; Gov</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="defi">DeFi &amp; DAO</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="science">Science</button>
+        </div>
+
+        <!-- Featured Ventures Grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+
+          <!-- AGENTIC AI -->
+          <article class="venture-card featured" data-category="agentic" data-url="https://meta-agentics-zej6tow.gamma.site/">
+            <div class="vc-tag">Featured</div>
+            <div class="vc-category">Agentic AI</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                <polygon points="20,3 37,12.5 37,27.5 20,37 3,27.5 3,12.5"/>
+                <circle cx="20" cy="20" r="4" fill="currentColor" opacity="0.7"/>
+                <line x1="20" y1="12" x2="20" y2="16" stroke-width="1.5" opacity="0.5"/>
+                <line x1="20" y1="24" x2="20" y2="28" stroke-width="1.5" opacity="0.5"/>
+                <line x1="12" y1="20" x2="16" y2="20" stroke-width="1.5" opacity="0.5"/>
+                <line x1="24" y1="20" x2="28" y2="20" stroke-width="1.5" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Meta-Agentics</h3>
+            <p class="vc-desc">Engineering collective intelligence and emergent coordination across autonomous agent swarms. On-chain execution, DAO governance, and simulated world reasoning.</p>
+            <div class="vc-tags"><span>Multi-Agent</span><span>Blockchain</span><span>DAO</span></div>
+            <a href="https://meta-agentics-zej6tow.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="agentic" data-url="https://coagent-hub-a54i3ez.gamma.site/">
+            <div class="vc-category">Agentic AI</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <circle cx="10" cy="20" r="5"/>
+                <circle cx="30" cy="12" r="5"/>
+                <circle cx="30" cy="28" r="5"/>
+                <line x1="15" y1="20" x2="25" y2="14"/>
+                <line x1="15" y1="20" x2="25" y2="26"/>
+                <line x1="25" y1="14" x2="25" y2="26" opacity="0.3"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">CoAgentHub</h3>
+            <p class="vc-desc">Decentralized agent collaboration platform for DAOs, DeFi, and enterprise — connecting autonomous agents across 50+ protocols.</p>
+            <div class="vc-tags"><span>Coordination</span><span>DeFi</span></div>
+            <a href="https://coagent-hub-a54i3ez.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="agentic" data-url="https://mcp-superassistant-y6yoiai.gamma.site/">
+            <div class="vc-category">Agentic AI</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <rect x="6" y="8" width="28" height="20" rx="3"/>
+                <path d="M14 18h12M14 22h8"/>
+                <circle cx="32" cy="10" r="4" fill="var(--color-accent)" stroke="none" opacity="0.8"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">MCP SuperAssistant</h3>
+            <p class="vc-desc">Model Context Protocol supercharged — a universal AI assistant hub bridging diverse LLM agents under a single coordination layer.</p>
+            <div class="vc-tags"><span>MCP</span><span>LLM</span></div>
+            <a href="https://mcp-superassistant-y6yoiai.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="agentic" data-url="https://proactive-automation-9k7xeeb.gamma.site/">
+            <div class="vc-category">Agentic AI</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <path d="M8 32L20 8l12 24"/>
+                <path d="M12 24h16"/>
+                <circle cx="20" cy="8" r="2.5" fill="currentColor" opacity="0.7"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Proactive Automation</h3>
+            <p class="vc-desc">AI-driven workflows that anticipate needs before they arise — proactive execution layers for enterprise intelligence.</p>
+            <div class="vc-tags"><span>Automation</span><span>Enterprise</span></div>
+            <a href="https://proactive-automation-9k7xeeb.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="agentic" data-url="https://interagentnet-2tfvau1.gamma.site/">
+            <div class="vc-category">Agentic AI</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <circle cx="20" cy="20" r="12"/>
+                <path d="M20 8c-4 4-6.5 7.6-6.5 12s2.5 8 6.5 12M20 8c4 4 6.5 7.6 6.5 12S24 28 20 32M8 20h24"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">InterAgentNet</h3>
+            <p class="vc-desc">A global network fabric for agent-to-agent communication — open protocols for the decentralized agent internet.</p>
+            <div class="vc-tags"><span>Protocol</span><span>Network</span></div>
+            <a href="https://interagentnet-2tfvau1.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <!-- NEUROTECHNOLOGY -->
+          <article class="venture-card featured" data-category="neuro" data-url="https://meet-trinity-ed4aml6.gamma.site/">
+            <div class="vc-tag">Featured</div>
+            <div class="vc-category">Neurotechnology</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                <ellipse cx="20" cy="18" rx="12" ry="10"/>
+                <path d="M14 28l-2 8M26 28l2 8"/>
+                <path d="M14 18c0-4 3-7 6-7s6 3 6 7" stroke-dasharray="2 2"/>
+                <line x1="20" y1="10" x2="20" y2="6"/>
+                <circle cx="20" cy="5" r="1.5" fill="currentColor" opacity="0.6"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Trinity Device</h3>
+            <p class="vc-desc">The third core device — a portable AI hardware companion with local NPU (45 TOPS), 18hr battery, and zero-cloud privacy. Your intelligence, on-device.</p>
+            <div class="vc-tags"><span>Hardware</span><span>Edge AI</span><span>Privacy</span></div>
+            <a href="https://meet-trinity-ed4aml6.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="neuro" data-url="https://bci-genesis-wyoybdb.gamma.site/">
+            <div class="vc-category">Neurotechnology</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <path d="M20 6c-8 0-13 6-13 12 0 5 3 9 8 11l1 5h8l1-5c5-2 8-6 8-11 0-6-5-12-13-12z"/>
+                <path d="M15 20s1-3 5-3 5 3 5 3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">BCI Genesis</h3>
+            <p class="vc-desc">Fusing brain-computer interfaces with synthetic biology to pioneer cognitive enhancement, neurological repair, and mind-controlled devices.</p>
+            <div class="vc-tags"><span>BCI</span><span>Neurotech</span></div>
+            <a href="https://bci-genesis-wyoybdb.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="neuro" data-url="https://neurocybernetics-hub-7nhc365.gamma.site/">
+            <div class="vc-category">Neurotechnology</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <circle cx="20" cy="14" r="7"/>
+                <path d="M10 34c0-7 20-7 20 0"/>
+                <path d="M28 14c4-1 8 2 8 6" opacity="0.5"/>
+                <path d="M12 14c-4-1-8 2-8 6" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">NeuroCybernetics</h3>
+            <p class="vc-desc">Hub for the convergence of neuroscience and cybernetics — bidirectional BCI systems and neural interface standards.</p>
+            <div class="vc-tags"><span>Cybernetics</span><span>Interface</span></div>
+            <a href="https://neurocybernetics-hub-7nhc365.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <!-- QUANTUM -->
+          <article class="venture-card featured" data-category="quantum" data-url="https://agentic-quantum-4yx8gza.gamma.site/">
+            <div class="vc-tag">Featured</div>
+            <div class="vc-category">Quantum</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                <circle cx="20" cy="20" r="4"/>
+                <ellipse cx="20" cy="20" rx="16" ry="6" transform="rotate(-30 20 20)"/>
+                <ellipse cx="20" cy="20" rx="16" ry="6" transform="rotate(30 20 20)"/>
+                <ellipse cx="20" cy="20" rx="16" ry="6"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Quantum Phase</h3>
+            <p class="vc-desc">Agentic quantum computing applications — QAOA algorithms, quantum cryptography, and the next generation of probabilistic AI computation.</p>
+            <div class="vc-tags"><span>QAOA</span><span>Cryptography</span><span>Quantum AI</span></div>
+            <a href="https://agentic-quantum-4yx8gza.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="quantum" data-url="https://qbit-insight-9fe2n20.gamma.site/">
+            <div class="vc-category">Quantum</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <rect x="8" y="8" width="10" height="10" rx="1"/>
+                <rect x="22" y="8" width="10" height="10" rx="1" opacity="0.5"/>
+                <rect x="8" y="22" width="10" height="10" rx="1" opacity="0.5"/>
+                <rect x="22" y="22" width="10" height="10" rx="1"/>
+                <line x1="18" y1="13" x2="22" y2="13"/>
+                <line x1="13" y1="18" x2="13" y2="22"/>
+                <line x1="27" y1="18" x2="27" y2="22"/>
+                <line x1="18" y1="27" x2="22" y2="27"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">QBit Insight</h3>
+            <p class="vc-desc">Quantum analytics and insight platform — translating quantum computational outputs into actionable intelligence for enterprise teams.</p>
+            <div class="vc-tags"><span>Analytics</span><span>Enterprise</span></div>
+            <a href="https://qbit-insight-9fe2n20.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="quantum" data-url="https://cryptixor-e45gqs3.gamma.site/">
+            <div class="vc-category">Quantum</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <rect x="11" y="17" width="18" height="14" rx="2"/>
+                <path d="M15 17v-4a5 5 0 0110 0v4"/>
+                <circle cx="20" cy="24" r="2" fill="currentColor" opacity="0.6"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Cryptixor</h3>
+            <p class="vc-desc">Post-quantum cryptography infrastructure — building security systems resilient to quantum computing threats.</p>
+            <div class="vc-tags"><span>Security</span><span>Post-Quantum</span></div>
+            <a href="https://cryptixor-e45gqs3.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <!-- ETHICS & GOVERNANCE -->
+          <article class="venture-card featured" data-category="ethics" data-url="https://ethics-in-silicon-elr3bbi.gamma.site/">
+            <div class="vc-tag">Featured</div>
+            <div class="vc-category">Ethics &amp; Gov</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                <path d="M20 4l4 8h9l-7 6 3 9-9-5-9 5 3-9-7-6h9z"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Ethics in Silicon</h3>
+            <p class="vc-desc">Where technology meets accountability. Investigative journalism, case files, and toolkits exposing the moral architecture embedded in AI systems.</p>
+            <div class="vc-tags"><span>Accountability</span><span>Policy</span><span>Research</span></div>
+            <a href="https://ethics-in-silicon-elr3bbi.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="ethics" data-url="https://sovereign-ai-9rqwg0a.gamma.site/">
+            <div class="vc-category">Ethics &amp; Gov</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <circle cx="20" cy="20" r="14"/>
+                <path d="M20 6c-5 4-8 8-8 14s3 10 8 14M20 6c5 4 8 8 8 14s-3 10-8 14M6 20h28"/>
+                <path d="M8 13h24M8 27h24" opacity="0.4"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Sovereign AI</h3>
+            <p class="vc-desc">Aligning AI development with national sovereignty — frameworks for culturally-aware, democratically-accountable AI governance across nations.</p>
+            <div class="vc-tags"><span>Governance</span><span>Policy</span></div>
+            <a href="https://sovereign-ai-9rqwg0a.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="ethics" data-url="https://silicon-ethics-pevlcet.gamma.site/">
+            <div class="vc-category">Ethics &amp; Gov</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <path d="M20 6v28M8 14l12-8 12 8M8 26l12 8 12-8"/>
+                <line x1="8" y1="20" x2="32" y2="20" opacity="0.4"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Silicon Ethics</h3>
+            <p class="vc-desc">Practical ethics frameworks for technology organizations — auditing tools, compliance guides, and responsible AI standards.</p>
+            <div class="vc-tags"><span>Standards</span><span>Compliance</span></div>
+            <a href="https://silicon-ethics-pevlcet.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <!-- DEFI & DAO -->
+          <article class="venture-card featured" data-category="defi" data-url="https://dao-factory-s7rbqtw.gamma.site/">
+            <div class="vc-tag">Featured</div>
+            <div class="vc-category">DeFi &amp; DAO</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                <rect x="6" y="20" width="8" height="14" rx="1"/>
+                <rect x="16" y="12" width="8" height="22" rx="1"/>
+                <rect x="26" y="6" width="8" height="28" rx="1"/>
+                <line x1="6" y1="34" x2="34" y2="34"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">DAO Factory</h3>
+            <p class="vc-desc">Infrastructure for spinning up, governing, and evolving decentralized autonomous organizations — from legal wrappers to smart contract templates.</p>
+            <div class="vc-tags"><span>DAO</span><span>Smart Contracts</span><span>Governance</span></div>
+            <a href="https://dao-factory-s7rbqtw.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="defi" data-url="https://crypto-dao-toolkit-iv6hgyt.gamma.site/">
+            <div class="vc-category">DeFi &amp; DAO</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <circle cx="20" cy="20" r="10"/>
+                <path d="M16 16h4a4 4 0 010 8h-4v-8zM16 24h6"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Crypto DAO</h3>
+            <p class="vc-desc">Complete toolkit for building crypto-native DAOs — governance tokens, treasury management, and on-chain voting infrastructure.</p>
+            <div class="vc-tags"><span>Crypto</span><span>Treasury</span></div>
+            <a href="https://crypto-dao-toolkit-iv6hgyt.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="defi" data-url="https://escrow-chain-oe35ml3.gamma.site/">
+            <div class="vc-category">DeFi &amp; DAO</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <rect x="8" y="14" width="24" height="18" rx="2"/>
+                <path d="M14 14v-4a6 6 0 0112 0v4"/>
+                <path d="M16 23l3 3 5-6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Escrow Chain</h3>
+            <p class="vc-desc">Trustless escrow infrastructure on-chain — secure, programmable asset custody for DeFi transactions and cross-party agreements.</p>
+            <div class="vc-tags"><span>Escrow</span><span>DeFi</span></div>
+            <a href="https://escrow-chain-oe35ml3.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <!-- SCIENCE -->
+          <article class="venture-card featured" data-category="science" data-url="https://programmable-research-3v1gtvw.gamma.site/">
+            <div class="vc-tag">Featured</div>
+            <div class="vc-category">Science</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+                <path d="M14 6v16l-8 12h28L26 22V6"/>
+                <line x1="12" y1="6" x2="28" y2="6"/>
+                <circle cx="20" cy="30" r="2" fill="currentColor" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Programmable Research</h3>
+            <p class="vc-desc">Science that executes itself — transforming static research into self-running, smart-contract-verified, autonomously funded scientific pipelines.</p>
+            <div class="vc-tags"><span>Research-as-Code</span><span>Smart Contracts</span></div>
+            <a href="https://programmable-research-3v1gtvw.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="science" data-url="https://co-science-59u6pwa.gamma.site/">
+            <div class="vc-category">Science</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <circle cx="13" cy="20" r="8"/>
+                <circle cx="27" cy="20" r="8"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">Co-Science</h3>
+            <p class="vc-desc">Collaborative science platform — connecting researchers, institutions, and AI agents for accelerated, open discovery.</p>
+            <div class="vc-tags"><span>Open Science</span><span>Collaboration</span></div>
+            <a href="https://co-science-59u6pwa.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+          <article class="venture-card" data-category="science" data-url="https://hypothesischain-2crhrfz.gamma.site/">
+            <div class="vc-category">Science</div>
+            <div class="vc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <path d="M8 28l6-10 6 6 6-12 6 8"/>
+                <circle cx="8" cy="28" r="2" fill="currentColor" opacity="0.6"/>
+                <circle cx="32" cy="20" r="2" fill="currentColor" opacity="0.6"/>
+              </svg>
+            </div>
+            <h3 class="vc-name">HypothesisChain</h3>
+            <p class="vc-desc">Blockchain-verified hypothesis tracking — immutable scientific record-keeping, reproducibility verification, and decentralized peer review.</p>
+            <div class="vc-tags"><span>Blockchain</span><span>Open Science</span></div>
+            <a href="https://hypothesischain-2crhrfz.gamma.site/" target="_blank" rel="noopener" class="vc-link">View Venture →</a>
+          </article>
+
+        </div><!-- /portfolio-grid -->
+
+        <div class="portfolio-cta reveal">
+          <p>Exploring 200+ ventures across AI, neurotech, quantum, DeFi, sustainability, and more.</p>
+          <a href="#contact" class="btn btn--outline">Explore Partnership Opportunities</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ ETHICS ═══════════════════════════════════ -->
+    <section class="section ethics-section" id="ethics" aria-labelledby="ethics-title">
+      <div class="container">
+        <div class="ethics-grid">
+          <div class="ethics-content">
+            <span class="section-label reveal">Our Commitment</span>
+            <h2 class="section-title reveal" id="ethics-title">AI That Answers to Humans</h2>
+            <p class="reveal">
+              Every venture in the Agentics.Ventures portfolio must pass an ethical review before incubation begins. We apply a four-part framework drawn from NIST AI RMF principles, informed consent traditions, and our own published Agentics Ethics Charter.
+            </p>
+
+            <div class="ethics-principles reveal">
+              <div class="ethics-principle">
+                <span class="ep-number">01</span>
+                <div>
+                  <h3>Transparency</h3>
+                  <p>All AI systems we build must be explainable to the humans they affect. No black-box decisions in high-stakes domains.</p>
+                </div>
+              </div>
+              <div class="ethics-principle">
+                <span class="ep-number">02</span>
+                <div>
+                  <h3>Accountability</h3>
+                  <p>Clear chains of responsibility at every layer — from algorithm to deployment, from startup to platform.</p>
+                </div>
+              </div>
+              <div class="ethics-principle">
+                <span class="ep-number">03</span>
+                <div>
+                  <h3>Fairness</h3>
+                  <p>Active bias auditing, inclusive data pipelines, and equitable access to the benefits AI creates.</p>
+                </div>
+              </div>
+              <div class="ethics-principle">
+                <span class="ep-number">04</span>
+                <div>
+                  <h3>Safety by Design</h3>
+                  <p>Alignment is a pre-condition, not a retrofit. We build guardrails into systems architecture from day one.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ethics-visual reveal">
+            <div class="ethics-ring-chart" aria-hidden="true">
+              <svg viewBox="0 0 260 260" fill="none">
+                <!-- Outer ring: Transparency -->
+                <circle cx="130" cy="130" r="120" stroke="var(--color-accent)" stroke-width="4" stroke-dasharray="188 565" stroke-dashoffset="0" opacity="0.9"/>
+                <!-- Second ring: Accountability -->
+                <circle cx="130" cy="130" r="100" stroke="var(--color-accent-alt)" stroke-width="4" stroke-dasharray="157 471" stroke-dashoffset="-188" opacity="0.7"/>
+                <!-- Third ring: Fairness -->
+                <circle cx="130" cy="130" r="80" stroke="var(--color-accent)" stroke-width="4" stroke-dasharray="126 377" stroke-dashoffset="-345" opacity="0.5"/>
+                <!-- Inner ring: Safety -->
+                <circle cx="130" cy="130" r="60" stroke="var(--color-accent-alt)" stroke-width="4" stroke-dasharray="94 283" stroke-dashoffset="-471" opacity="0.4"/>
+                <!-- Center -->
+                <circle cx="130" cy="130" r="28" fill="var(--color-surface)" stroke="var(--color-border)" stroke-width="1.5"/>
+                <text x="130" y="127" text-anchor="middle" font-size="10" fill="var(--color-text-muted)" font-family="Satoshi, sans-serif">Ethics</text>
+                <text x="130" y="140" text-anchor="middle" font-size="10" fill="var(--color-text-muted)" font-family="Satoshi, sans-serif">Framework</text>
+                <!-- Labels -->
+                <text x="242" y="50" text-anchor="middle" font-size="9" fill="var(--color-accent)" font-family="Satoshi, sans-serif">Transparency</text>
+                <text x="36" y="80" text-anchor="middle" font-size="9" fill="var(--color-accent-alt)" font-family="Satoshi, sans-serif">Accountability</text>
+                <text x="34" y="185" text-anchor="middle" font-size="9" fill="var(--color-accent)" font-family="Satoshi, sans-serif">Fairness</text>
+                <text x="220" y="210" text-anchor="middle" font-size="9" fill="var(--color-accent-alt)" font-family="Satoshi, sans-serif">Safety</text>
+              </svg>
+            </div>
+            <div class="ethics-charter-card">
+              <h4>Agentics Ethics Charter</h4>
+              <p>Our full ethical framework is published openly. We invite review, critique, and contribution from the global AI community.</p>
+              <a href="#contact" class="text-link">Read the Charter →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ COMMUNITY ═══════════════════════════════════ -->
+    <section class="section community-section" id="community" aria-labelledby="community-title">
+      <div class="community-bg" aria-hidden="true">
+        <div class="community-gradient"></div>
+      </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal">Open Collaboration</span>
+          <h2 class="section-title reveal" id="community-title">Build the Future With Us</h2>
+          <p class="section-sub reveal">The Agentics ecosystem is an open network. Whether you're a researcher, engineer, founder, investor, or simply curious — there's a role for you here.</p>
+        </div>
+
+        <div class="community-cards">
+          <div class="community-card reveal">
+            <div class="cc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <path d="M10 20l4 4 6-8"/>
+                <rect x="4" y="8" width="32" height="24" rx="3"/>
+                <line x1="4" y1="16" x2="36" y2="16" opacity="0.3"/>
+              </svg>
+            </div>
+            <h3>Researchers</h3>
+            <p>Access our open research infrastructure, apply for Foundation grants, and contribute to the Agentics Knowledge Commons.</p>
+            <a href="#contact" class="text-link">Apply for Research Access →</a>
+          </div>
+
+          <div class="community-card reveal reveal--delay-1">
+            <div class="cc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <polyline points="14,10 8,20 14,30"/>
+                <polyline points="26,10 32,20 26,30"/>
+                <line x1="16" y1="20" x2="24" y2="20" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3>Builders &amp; Engineers</h3>
+            <p>Contribute to open-source agent frameworks, join working groups, and help define the protocols powering the next internet.</p>
+            <a href="#contact" class="text-link">Join the Engineering Network →</a>
+          </div>
+
+          <div class="community-card reveal reveal--delay-2">
+            <div class="cc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <circle cx="14" cy="14" r="7"/>
+                <circle cx="28" cy="26" r="7"/>
+                <line x1="19" y1="16" x2="23" y2="22" opacity="0.4"/>
+              </svg>
+            </div>
+            <h3>Founders</h3>
+            <p>Pitch your venture for studio incubation. We provide capital, infrastructure, mentorship, and a portfolio of co-ventures to grow alongside.</p>
+            <a href="#contact" class="text-link">Submit Your Venture →</a>
+          </div>
+
+          <div class="community-card reveal reveal--delay-3">
+            <div class="cc-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                <path d="M8 30V14l12-8 12 8v16"/>
+                <rect x="15" y="20" width="10" height="10"/>
+              </svg>
+            </div>
+            <h3>Investors &amp; Partners</h3>
+            <p>Strategic investment in the Agentics.Ventures portfolio — from seed-stage experiments to scaled infrastructure plays.</p>
+            <a href="#contact" class="text-link">Explore Investment →</a>
+          </div>
+        </div>
+
+        <!-- Newsletter / Community CTA -->
+        <div class="community-newsletter reveal">
+          <div class="newsletter-content">
+            <h3>Join the Agentics Newsletter</h3>
+            <p>Weekly insights on agentic AI, frontier research, and portfolio news — no hype, just signal.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" aria-label="Newsletter signup">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+          <p class="newsletter-note" id="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ BLOG / INSIGHTS ═══════════════════════════════════ -->
+    <section class="section blog-section" id="blog" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal">Latest Thinking</span>
+          <h2 class="section-title reveal" id="blog-title">Insights from the Frontier</h2>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card blog-card--featured reveal">
+            <div class="blog-category">Agentic AI</div>
+            <h3>The Emergence Problem: Why Multi-Agent Coordination Is Harder Than AGI</h3>
+            <p>Collective intelligence in agent swarms isn't just a technical challenge — it's a governance challenge. How do you build constitutions for machines?</p>
+            <div class="blog-meta">
+              <span class="blog-date">April 2026</span>
+              <span class="blog-read">8 min read</span>
+            </div>
+            <a href="#contact" class="text-link">Read the Essay →</a>
+          </article>
+
+          <article class="blog-card reveal reveal--delay-1">
+            <div class="blog-category">Ethics</div>
+            <h3>NIST AI RMF in Practice: What Startup Studios Must Do Differently</h3>
+            <p>Risk management frameworks weren't designed for move-fast-and-build-agents. Here's how we adapted NIST for the studio context.</p>
+            <div class="blog-meta">
+              <span class="blog-date">March 2026</span>
+              <span class="blog-read">6 min read</span>
+            </div>
+            <a href="#contact" class="text-link">Read the Essay →</a>
+          </article>
+
+          <article class="blog-card reveal reveal--delay-2">
+            <div class="blog-category">Neurotechnology</div>
+            <h3>The Trinity Puck: Building EEG-Enabled Biometric AI at the Edge</h3>
+            <p>A deep dive into the hardware-software integration challenges of deploying BCI-enabled AI outside the lab environment.</p>
+            <div class="blog-meta">
+              <span class="blog-date">February 2026</span>
+              <span class="blog-read">10 min read</span>
+            </div>
+            <a href="#contact" class="text-link">Read the Essay →</a>
+          </article>
+
+          <article class="blog-card reveal reveal--delay-3">
+            <div class="blog-category">Quantum</div>
+            <h3>QAOA Meets Agentic Reasoning: A Framework for Quantum-Assisted Decision Making</h3>
+            <p>How quantum approximate optimization algorithms can augment, not replace, the reasoning layers of autonomous AI agents.</p>
+            <div class="blog-meta">
+              <span class="blog-date">January 2026</span>
+              <span class="blog-read">12 min read</span>
+            </div>
+            <a href="#contact" class="text-link">Read the Essay →</a>
+          </article>
+        </div>
+
+        <div class="blog-cta reveal">
+          <a href="#contact" class="btn btn--outline">Subscribe for New Essays</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ CONTACT ═══════════════════════════════════ -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-content">
+            <span class="section-label reveal">Get Involved</span>
+            <h2 class="section-title reveal" id="contact-title">Let's Build Something Meaningful</h2>
+            <p class="reveal">
+              Whether you're pitching a venture, proposing a research collaboration, exploring investment, or simply want to be part of what we're building — we'd love to hear from you.
+            </p>
+
+            <div class="contact-channels reveal">
+              <div class="channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="M2 8l10 6 10-6"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>General Inquiries</strong>
+                  <a href="mailto:hello@agentics.ventures">hello@agentics.ventures</a>
+                </div>
+              </div>
+              <div class="channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <path d="M12 2C8 2 5 5 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-4-3-7-7-7z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Foundation Office</strong>
+                  <span>United States &amp; Global</span>
+                </div>
+              </div>
+              <div class="channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <a href="https://linkedin.com/company/agentics" target="_blank" rel="noopener">Agentics</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="contact-form" aria-label="Contact form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name">Name</label>
+                  <input type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="cf-email">Email</label>
+                  <input type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cf-type">I'm interested in…</label>
+                <select id="cf-type" name="type" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option value="venture">Pitching a venture</option>
+                  <option value="research">Research collaboration</option>
+                  <option value="investment">Investment / Partnership</option>
+                  <option value="foundation">Foundation programs</option>
+                  <option value="community">Joining the community</option>
+                  <option value="press">Press / Media</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" rows="5" placeholder="Tell us what you're building or what you need…" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+              <p class="form-msg" id="form-msg" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="footer-logo-link" aria-label="Agentics.Ventures home">
+            <svg class="logo-svg" viewBox="0 0 160 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" stroke="currentColor" stroke-width="2" fill="none"/>
+              <circle cx="16" cy="16" r="3.5" fill="currentColor"/>
+              <line x1="28" y1="16" x2="36" y2="16" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+              <text x="42" y="22" font-family="'Clash Display', sans-serif" font-size="15" font-weight="600" fill="currentColor" letter-spacing="0.5">AGENTICS</text>
+              <text x="131" y="22" font-family="'Clash Display', sans-serif" font-size="15" font-weight="400" fill="currentColor" opacity="0.55">.V</text>
+            </svg>
+          </a>
+          <p class="footer-tagline">Building the autonomous AI future — responsibly, openly, together.</p>
+          <div class="footer-badges">
+            <span class="badge">Open Source</span>
+            <span class="badge">Ethics First</span>
+            <span class="badge">Human-Centered</span>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-col">
+            <h4>Studio</h4>
+            <ul role="list">
+              <li><a href="#mission">Mission</a></li>
+              <li><a href="#foundation">Foundation</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#ethics">Ethics Charter</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Community</h4>
+            <ul role="list">
+              <li><a href="#community">Get Involved</a></li>
+              <li><a href="#community">For Researchers</a></li>
+              <li><a href="#community">For Founders</a></li>
+              <li><a href="#community">For Investors</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul role="list">
+              <li><a href="#blog">Insights</a></li>
+              <li><a href="#contact">Press Kit</a></li>
+              <li><a href="#contact">API &amp; Docs</a></li>
+              <li><a href="#contact">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025–2026 Agentics.Ventures. All rights reserved. Part of the Agentics ecosystem.</p>
+        <p class="footer-domains">
+          <span>agentics.ventures</span> ·
+          <span>agentics.inc</span> ·
+          <span>agentics.free</span> ·
+          <span>meta-agentics.com</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
